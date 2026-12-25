@@ -61,3 +61,20 @@ Velkor runs locally on your computer. Usage history, reports, and settings are s
 ## Licence
 
 Velkor is proprietary freeware (not open source). See [LICENSE](LICENSE.txt) for the full End-User Freeware Licence Agreement, and `THIRD-PARTY-NOTICES.txt` (installed alongside `velkor.exe` and viewable in **Settings > About**) for third-party software and font notices.
+
+## Screenshots
+
+![Velkor screenshot 1](screenshots/screenshot-1.png)
+
+![Velkor screenshot 2](screenshots/screenshot-2.png)
+
+![Velkor screenshot 3](screenshots/screenshot-3.png)
+
+![Velkor screenshot 4](screenshots/screenshot-4.png)
+
+![Velkor screenshot 5](screenshots/screenshot-5.png)
+
+![Velkor screenshot 6](screenshots/screenshot-6.png)
+
+![Velkor screenshot 7](screenshots/screenshot-7.png)
+
