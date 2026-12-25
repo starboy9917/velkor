@@ -1,0 +1,34 @@
+Velkor — END-USER FREEWARE LICENCE AGREEMENT
+Copyright (c) 2026 Velkor
+Contact: dhairyajethas@gmail.com
+All rights reserved.
+
+1. FREEWARE GRANT (NOT OPEN SOURCE)
+Velkor is proprietary freeware and is NOT open-source software. Subject to this agreement, you are granted a non-exclusive, royalty-free licence to download, install and use unmodified copies of Velkor for personal or internal business use. You may redistribute the unmodified official installer free of charge, provided this agreement is included and nothing is changed.
+
+2. RESTRICTIONS
+You may NOT: redistribute modified, patched, repackaged or derivative copies of Velkor; sell, rent or charge for Velkor; reverse engineer, decompile or disassemble Velkor or attempt to derive its source code, except to the extent applicable law permits despite this restriction; remove or alter any copyright or proprietary notices.
+
+3. SYSTEM-LEVEL FEATURES
+Velkor requires administrator rights and can change system settings, end processes, adjust display, audio and power settings, delete files you select (moved to the Recycle Bin by default) and lock, restart or shut down your computer. You are responsible for actions you confirm. Back up important data before cleaning or ending processes.
+
+4. PRIVACY
+Velkor runs on your computer. Usage history and settings are stored locally in your user profile and can be cleared inside the app. Velkor does not collect or transmit personal data.
+
+5. THIRD-PARTY COMPONENTS
+Velkor includes third-party software and fonts licensed under their own terms. See THIRD-PARTY-NOTICES.txt.
+
+6. DISCLAIMER OF WARRANTY
+Velkor is provided "AS IS", without warranty of any kind, express or implied, including merchantability, fitness for a particular purpose and non-infringement.
+
+7. LIMITATION OF LIABILITY
+To the maximum extent permitted by law, the copyright holder is not liable for any indirect or consequential loss, or for data loss, arising from the use of Velkor. Total liability is limited to the amount you paid for Velkor, which is zero.
+
+8. TERMINATION
+This licence ends automatically if you breach it. You must then stop using and uninstall all copies of Velkor.
+
+9. GOVERNING LAW
+This agreement is governed by the laws of India.
+
+Owner: Velkor
+Contact: dhairyajethas@gmail.com
